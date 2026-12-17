@@ -1,0 +1,15 @@
+[general]
+name=Add Point By Coordinates
+qgisMinimumVersion=3.0
+qgisMaximumVersion=3.99
+description=Внесение точечного объекта по координатам X и Y с клавиатуры
+version=1.0
+author=you
+email=you@example.com
+about=Введите X и Y и нажмите Enter — точка добавляется на активный слой.
+tracker=
+repository=
+category=Vector
+icon=icon.png
+experimental=False
+deprecated=False
